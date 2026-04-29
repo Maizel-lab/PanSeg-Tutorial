@@ -62,9 +62,9 @@ The slides for the introduction [are available here](https://heibox.uni-heidelbe
 
 # Datasets:
 
-You can retrieve the data that will be used from [here](https://heibox.uni-heidelberg.de/f/3268a23b22e64fd1b523/)
+You can retrieve the data that will be used from [here](https://heibox.uni-heidelberg.de/f/3268a23b22e64fd1b523/?dl=1)
 
-‼️ The data is quite large once unzipped (~3 Gb)
+‼️ The data is quite large once unzipped (~1.5 Gb)
 
 
 
