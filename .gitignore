@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# My editions
+*.zip
+Datasets/
+*.pdf
+*.key
+*.sh
+*.exe
